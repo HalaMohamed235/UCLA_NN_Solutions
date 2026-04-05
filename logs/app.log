@@ -1,0 +1,20 @@
+2026-04-03 19:48:54,143 - INFO - Data loaded successfully.
+2026-04-03 19:48:54,149 - INFO - Preprocessing completed.
+2026-04-03 19:48:54,153 - INFO - Data split and scaled.
+2026-04-03 19:48:54,442 - INFO - Model trained successfully. Accuracy: 0.87
+2026-04-03 19:48:54,446 - INFO - Model saved successfully.
+2026-04-04 17:03:03,672 - INFO - Data loaded successfully.
+2026-04-04 17:03:03,672 - INFO - Preprocessing completed.
+2026-04-04 17:03:03,672 - INFO - Data split and scaled.
+2026-04-04 17:03:03,982 - INFO - Model trained successfully. Accuracy: 0.87
+2026-04-04 17:03:03,982 - INFO - Model saved successfully.
+2026-04-04 17:03:57,485 - INFO - Data loaded successfully.
+2026-04-04 17:03:57,489 - INFO - Preprocessing completed.
+2026-04-04 17:03:57,505 - INFO - Data split and scaled.
+2026-04-04 17:03:57,815 - INFO - Model trained successfully. Accuracy: 0.87
+2026-04-04 17:03:57,819 - INFO - Model saved successfully.
+2026-04-04 17:08:17,311 - INFO - Data loaded successfully.
+2026-04-04 17:08:17,315 - INFO - Preprocessing completed.
+2026-04-04 17:08:17,319 - INFO - Data split and scaled.
+2026-04-04 17:08:17,627 - INFO - Model trained successfully. Accuracy: 0.87
+2026-04-04 17:08:17,627 - INFO - Model saved successfully.
